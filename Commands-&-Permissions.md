@@ -10,6 +10,7 @@ A list of all the available commands this plugin includes. The table below inclu
 | `/emailer update` | Checks for any updates | **emailer.update** |
 | `/setemail <email>` | Sends a message with an authentication code to that email | **emailer.setemail** |
 | `/verify <code>` | Checks if the code from above matches the one typed | **emailer.verify** |
+| `/unsubscribe` | Removes the player from the email list | **emailer.unsubscribe** |
 
 # Permissions
 Other than the permission of each command above, there are other permissions for other things in the plugin.
