@@ -1,5 +1,7 @@
 # Commands
-A list of all the available commands this plugin includes. The table below includes the command name, the usage, the description and the permission required for it to work.
+A list of all the available commands this plugin includes. The table below includes the command name, the usage, the description, and the permission required for it to work.
+
+NOTE: Most of these are NOT needed as they can be replaced by the GUIs. Simply type /emailer
 
 | Command | Description | Permission |
 | ------------- | ------------- | ------------- |
