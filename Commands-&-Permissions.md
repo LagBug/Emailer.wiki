@@ -19,5 +19,5 @@ Other than the permission of each command above, there are other permissions for
 
 | Permission| Description |
 | ------------- | ------------- |
-| `emailer.*` | Basically gives all of the permissions |
-| `emailer.notify` | Get notified when an is sent to you |
+| `emailer.*` | Basically gives you all the permissions |
+| `emailer.notify` | Get notified when an email is sent to you |
